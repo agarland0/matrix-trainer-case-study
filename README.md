@@ -2,7 +2,7 @@
 
 Matrix reasoning puzzles show a 3x3 grid of shapes with one cell missing. You work out the rules behind the grid and pick the missing piece from six options. I built a trainer that generates these puzzles, then found you could often pick the right answer from the options alone, without solving the grid. This write-up covers how I measured that problem, fixed it, and kept it fixed.
 
-![Example puzzle](docs/example-puzzle.png)
+<p align="center"><img src="docs/example-puzzle.png" alt="Example puzzle: a 3x3 grid with one cell missing and six answer options" width="300"></p>
 
 **Live trainer:** link on my CV.
 
