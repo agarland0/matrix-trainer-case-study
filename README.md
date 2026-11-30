@@ -1,10 +1,10 @@
-# Measuring difficulty: evals for a puzzle generator
+# Puzzle Eval: measuring difficulty in a puzzle generator
 
-Matrix reasoning puzzles show a 3x3 grid of shapes with one cell missing. You work out the rules behind the grid and pick the missing piece from six options. I built a trainer that generates these puzzles, then found you could often pick the right answer from the options alone, without solving the grid. This write-up covers how I measured that problem, fixed it, and kept it fixed.
+Matrix puzzles show a 3x3 grid of shapes with one cell missing. You work out the rules behind the grid and pick the missing piece from six options. I built a puzzle app that generates these puzzles, then found you could often pick the right answer from the options alone, without solving the grid. This write-up covers how I measured that problem, fixed it, and kept it fixed.
 
 <p align="center"><img src="docs/example-puzzle.png" alt="Example puzzle: a 3x3 grid with one cell missing and six answer options" width="300"></p>
 
-**Live trainer:** link on my CV.
+**Live app:** link on my CV.
 
 ## Why I built it
 
@@ -39,7 +39,7 @@ The same steps apply to any AI eval: define "good" with a strict metric, attack 
 
 Version history and product decisions: [DECISIONS.md](DECISIONS.md)
 
-Full per-level measurements come with the trainer (link on my CV).
+Full per-level measurements come with the live app (link on my CV).
 
 ## How it was built
 
